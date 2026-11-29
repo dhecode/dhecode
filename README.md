@@ -5,7 +5,7 @@
 
 <!-- Typing SVG Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=Founder-Minded+Builder+%7C+0-to-1+Product+Execution;AI+Agents+%26+LLM+Pipelines+%7C+Scalable+Backend+Architecture;Python+%7C+TypeScript+%7C+Java+%7C+Go+%7C+Next.js+%7C+PostgreSQL+%7C+Docker;Shipped+Production+Systems+Serving+30%2C000%2B+Active+Users" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&lines=Technical+Founder+%7C+0-to-1+Product+Execution;AI+Agents+%26+LLM+Pipelines+%7C+Production+Backends;Python+%7C+Java+%7C+TypeScript+%7C+Go+%7C+React+%7C+Flutter;Building+Intelligent+Systems+%26+Scalable+Products" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -28,14 +28,63 @@
 
 ---
 
-### ⚡ Builder & Founder Thesis
+### ⚡ Builder & Founder Overview
 
 I build **autonomous AI systems and full-stack products from 0 to production** — owning everything from product strategy and UX to distributed backend architecture and deployment.
 
-- 🚀 **0-to-1 Product & Venture Execution:** Founded and shipped end-to-end AI automation platforms, real-time lead engines, and consumer web/mobile apps serving **30,000+ active users** across ~3 years of production engineering.
+- 🚀 **0-to-1 Product Execution:** ~3 years shipping production software — AI automation platforms, real-time lead engines, containerized backends, and cross-platform web/mobile apps.
 - 🤖 **AI Systems & LLM Engineering:** Designing autonomous agents, tool-calling pipelines, and high-throughput data/scraping engines (`Python`, `OpenAI`, `Gemini`, `LangChain`, `FastAPI`).
-- ⚙️ **Distributed Backends & CS Fundamentals:** Architecting fault-tolerant REST APIs, relational schemas, and containerized microservices (`Java`, `Node.js`, `Go`, `PostgreSQL`, `Redis`, `Docker`, `DSA`).
-- 📱 **Full-Stack & Mobile:** Shipping high-performance interfaces across `Next.js / React / TypeScript`, `Flutter`, and native `Swift / UIKit`.
+- ⚙️ **Backend, Systems & CS Fundamentals:** Architecting fault-tolerant REST APIs, relational schemas, and containerized services with strong algorithmic rigor (`Java`, `Node.js`, `Go`, `PostgreSQL`, `Redis`, `Docker`, `DSA`).
+- 📱 **Full-Stack & Mobile:** Shipping fast, production-grade interfaces across `React / Next.js / TypeScript`, `Flutter`, and native `Swift / UIKit`.
+
+---
+
+### 🛠️ Core Tech Stack
+
+<div align="center">
+
+#### 💻 Core Programming Languages
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,dart,go,postgres" alt="Core Languages" />
+</p>
+
+#### 🤖 AI & Python Core
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi" alt="AI & Python" />
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+</p>
+
+#### ⚛️ Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,html,css" alt="Frontend Development" />
+</p>
+
+#### 📱 Mobile Engineering
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,swift" alt="Mobile Development" />
+</p>
+
+#### ⚙️ Backend, Systems & Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=java,nodejs,express,postgres,mongodb,docker,redis" alt="Backend & Databases" />
+</p>
+
+#### ☁️ DevOps & Tooling
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,git,github,postman,linux,vscode,vercel" alt="DevOps & Tools" />
+</p>
+
+</div>
 
 ---
 
@@ -49,21 +98,6 @@ I build **autonomous AI systems and full-stack products from 0 to production** �
 | **📈 [Stock Market Predictor](https://github.com/dhecode/stock-market-predictor)** | Quantitative ML pipeline for market trend analysis and predictive modeling. | `Python` `ML` `Data Pipelines` | [Repo ↗](https://github.com/dhecode/stock-market-predictor) |
 | **📱 [Native iOS Expense Analytics](https://github.com/dhecode/Expense_Tracker)** | Native personal finance & expense analytics iOS app with persistent storage and budget visualizations. | `Swift` `UIKit` `CoreData` `iOS` | [Repo ↗](https://github.com/dhecode/Expense_Tracker) |
 | **🌐 [Next.js Portfolio Platform](https://github.com/dhecode/Utkarsh-PortFolio-main)** | Modern TypeScript/Next.js interactive showcase for ventures, engineering case studies, and product launches. | `Next.js` `TypeScript` `Tailwind` `Vercel` | [Live ↗](https://out-gamma-eight-88.vercel.app) · [Repo](https://github.com/dhecode/Utkarsh-PortFolio-main) |
-
----
-
-### 🛠️ Core Engineering Stack
-
-<div align="center">
-
-| Domain | Technologies |
-| :--- | :--- |
-| **AI & Data** | `Python` · `OpenAI API` · `Gemini` · `LangChain` · `FastAPI` · `Web Scraping` |
-| **Backend & Systems** | `Java` · `Node.js` · `Express` · `Go` · `PostgreSQL` · `MongoDB` · `Redis` |
-| **Frontend & Mobile** | `TypeScript` · `Next.js` · `React` · `Tailwind CSS` · `Flutter` · `Swift (UIKit)` |
-| **Infra & Delivery** | `Docker` · `Vercel` · `Supabase` · `Linux` · `GitHub Actions` · `REST APIs` |
-
-</div>
 
 ---
 
