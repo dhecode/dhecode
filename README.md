@@ -28,22 +28,22 @@
 
 ---
 
-### ⚡ Builder & Founder Overview
+### Builder & Founder Overview
 
 I build **autonomous AI systems and full-stack products from 0 to production** — owning everything from product strategy and UX to distributed backend architecture and deployment.
 
-- 🚀 **0-to-1 Product Execution:** ~3 years shipping production software — AI automation platforms, real-time lead engines, containerized backends, and cross-platform web/mobile apps.
-- 🤖 **AI Systems & LLM Engineering:** Designing autonomous agents, tool-calling pipelines, and high-throughput data/scraping engines (`Python`, `OpenAI`, `Gemini`, `LangChain`, `FastAPI`).
-- ⚙️ **Backend, Systems & CS Fundamentals:** Architecting fault-tolerant REST APIs, relational schemas, and containerized services with strong algorithmic rigor (`Java`, `Node.js`, `Go`, `PostgreSQL`, `Redis`, `Docker`, `DSA`).
-- 📱 **Full-Stack & Mobile:** Shipping fast, production-grade interfaces across `React / Next.js / TypeScript`, `Flutter`, and native `Swift / UIKit`.
+- **0-to-1 Product Execution:** ~3 years shipping production software — AI automation platforms, real-time lead engines, containerized backends, and cross-platform web/mobile apps.
+- **AI Systems & LLM Engineering:** Designing autonomous agents, tool-calling pipelines, and high-throughput data/scraping engines (`Python`, `OpenAI`, `Gemini`, `LangChain`, `FastAPI`).
+- **Backend, Systems & CS Fundamentals:** Architecting fault-tolerant REST APIs, relational schemas, and containerized services with strong algorithmic rigor (`Java`, `Node.js`, `Go`, `PostgreSQL`, `Redis`, `Docker`, `DSA`).
+- **Full-Stack & Mobile:** Shipping fast, production-grade interfaces across `React / Next.js / TypeScript`, `Flutter`, and native `Swift / UIKit`.
 
 ---
 
-### 🛠️ Core Tech Stack
+### Core Tech Stack
 
 <div align="center">
 
-#### 💻 Core Programming Languages
+#### Core Programming Languages
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
@@ -57,29 +57,29 @@ I build **autonomous AI systems and full-stack products from 0 to production** �
   <img src="https://skillicons.dev/icons?i=python,java,js,ts,dart,go,postgres" alt="Core Languages" />
 </p>
 
-#### 🤖 AI & Python Core
+#### AI & Python Core
 <p>
   <img src="https://skillicons.dev/icons?i=python,fastapi" alt="AI & Python" />
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
 </p>
 
-#### ⚛️ Frontend Development
+#### Frontend Development
 <p>
   <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,html,css" alt="Frontend Development" />
 </p>
 
-#### 📱 Mobile Engineering
+#### Mobile Engineering
 <p>
   <img src="https://skillicons.dev/icons?i=flutter,dart,swift" alt="Mobile Development" />
 </p>
 
-#### ⚙️ Backend, Systems & Databases
+#### Backend, Systems & Databases
 <p>
   <img src="https://skillicons.dev/icons?i=java,nodejs,express,postgres,mongodb,docker,redis" alt="Backend & Databases" />
 </p>
 
-#### ☁️ DevOps & Tooling
+#### DevOps & Tooling
 <p>
   <img src="https://skillicons.dev/icons?i=docker,git,github,postman,linux,vscode,vercel" alt="DevOps & Tools" />
 </p>
@@ -88,20 +88,20 @@ I build **autonomous AI systems and full-stack products from 0 to production** �
 
 ---
 
-### 🚀 Shipped Products & Flagship Systems
+### Shipped Products & Flagship Systems
 
 | Product / System | What It Solves | Architecture & Stack | Live / Code |
 | :--- | :--- | :--- | :--- |
-| **🧠 [Agentic RAG & Eval Engine](https://github.com/dhecode/agentic-rag-eval)** | Multi-route hybrid RAG (BM25 + Vector RRF) with Redis semantic caching, SSE streaming, and automated Recall@K / faithfulness evals. | `Python` `FastAPI` `Redis` `Docker` `Pytest` | [Repo ↗](https://github.com/dhecode/agentic-rag-eval) |
-| **⚡ [Go Distributed Task Queue](https://github.com/dhecode/go-distributed-taskqueue)** | High-throughput concurrent worker pool & per-tenant token-bucket rate limiter with idempotency keys, backoff retries, DLQ, and Prometheus metrics. | `Go` `PostgreSQL` `Redis` `Docker` `Prometheus` | [Repo ↗](https://github.com/dhecode/go-distributed-taskqueue) |
-| **🤖 [BotForge (AI Bot Store)](https://github.com/dhecode/ai-bot-store)** | Centralized marketplace to discover, test, and deploy AI automation bots with multi-persona live simulators. | `AI Agents` `JavaScript` `Supabase` `Vercel` | [Live ↗](https://botforge-alpha.vercel.app) · [Repo](https://github.com/dhecode/ai-bot-store) |
-| **📡 [Telegram Job Lead AI](https://github.com/dhecode/telegram-job-lead-bot)** | Autonomous intelligence bot scraping developer job boards, filtering signals with LLMs, and dispatching real-time alerts. | `Node.js` `Telegram API` `Webhooks` `Automation` | [Repo ↗](https://github.com/dhecode/telegram-job-lead-bot) |
-| **📱 [Native iOS Expense Analytics](https://github.com/dhecode/Expense_Tracker)** | Native personal finance & expense analytics iOS app with persistent storage and budget visualizations. | `Swift` `UIKit` `CoreData` `iOS` | [Repo ↗](https://github.com/dhecode/Expense_Tracker) |
-| **🌐 [Next.js Portfolio Platform](https://github.com/dhecode/Utkarsh-PortFolio-main)** | Modern TypeScript/Next.js interactive showcase for ventures, engineering case studies, and product launches. | `Next.js` `TypeScript` `Tailwind` `Vercel` | [Live ↗](https://out-gamma-eight-88.vercel.app) · [Repo](https://github.com/dhecode/Utkarsh-PortFolio-main) |
+| **[Agentic RAG & Eval Engine](https://github.com/dhecode/agentic-rag-eval)** | Multi-route hybrid RAG (BM25 + Vector RRF) with Redis semantic caching, SSE streaming, and automated Recall@K / faithfulness evals. | `Python` `FastAPI` `Redis` `Docker` `Pytest` | [Repo](https://github.com/dhecode/agentic-rag-eval) |
+| **[Go Distributed Task Queue](https://github.com/dhecode/go-distributed-taskqueue)** | High-throughput concurrent worker pool & per-tenant token-bucket rate limiter with idempotency keys, backoff retries, DLQ, and Prometheus metrics. | `Go` `PostgreSQL` `Redis` `Docker` `Prometheus` | [Repo](https://github.com/dhecode/go-distributed-taskqueue) |
+| **[BotForge (AI Bot Store)](https://github.com/dhecode/ai-bot-store)** | Centralized marketplace to discover, test, and deploy AI automation bots with multi-persona live simulators. | `AI Agents` `JavaScript` `Supabase` `Vercel` | [Live](https://botforge-alpha.vercel.app) · [Repo](https://github.com/dhecode/ai-bot-store) |
+| **[Telegram Job Lead AI](https://github.com/dhecode/telegram-job-lead-bot)** | Autonomous intelligence bot scraping developer job boards, filtering signals with LLMs, and dispatching real-time alerts. | `Node.js` `Telegram API` `Webhooks` `Automation` | [Repo](https://github.com/dhecode/telegram-job-lead-bot) |
+| **[Native iOS Expense Analytics](https://github.com/dhecode/Expense_Tracker)** | Native personal finance & expense analytics iOS app with persistent storage and budget visualizations. | `Swift` `UIKit` `CoreData` `iOS` | [Repo](https://github.com/dhecode/Expense_Tracker) |
+| **[Next.js Portfolio Platform](https://github.com/dhecode/Utkarsh-PortFolio-main)** | Modern TypeScript/Next.js interactive showcase for ventures, engineering case studies, and product launches. | `Next.js` `TypeScript` `Tailwind` `Vercel` | [Live](https://out-gamma-eight-88.vercel.app) · [Repo](https://github.com/dhecode/Utkarsh-PortFolio-main) |
 
 ---
 
-### 📊 GitHub Activity
+### GitHub Activity
 
 <div align="center">
 
@@ -116,7 +116,7 @@ I build **autonomous AI systems and full-stack products from 0 to production** �
 
 ---
 
-### 🤝 Let's Build
+### Let's Build
 
 Open to **Founding Engineer, AI / Full-Stack Engineer, and Technical Leadership roles** — as well as **co-founder & 0-to-1 product collaborations**.
 
