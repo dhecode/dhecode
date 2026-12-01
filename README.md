@@ -92,11 +92,11 @@ I build **autonomous AI systems and full-stack products from 0 to production** �
 
 | Product / System | What It Solves | Architecture & Stack | Live / Code |
 | :--- | :--- | :--- | :--- |
+| **[AI Ops Control Plane](https://github.com/dhecode/ai-ops-control-plane)** | Full-stack LLM observability, smart cost/latency model routing, and prompt-injection/PII guardrail scanner. | `Python` `FastAPI` `Next.js` `TypeScript` `Docker` | [Repo](https://github.com/dhecode/ai-ops-control-plane) |
 | **[Agentic RAG & Eval Engine](https://github.com/dhecode/agentic-rag-eval)** | Multi-route hybrid RAG (BM25 + Vector RRF) with Redis semantic caching, SSE streaming, and automated Recall@K / faithfulness evals. | `Python` `FastAPI` `Redis` `Docker` `Pytest` | [Repo](https://github.com/dhecode/agentic-rag-eval) |
 | **[Go Distributed Task Queue](https://github.com/dhecode/go-distributed-taskqueue)** | High-throughput concurrent worker pool & per-tenant token-bucket rate limiter with idempotency keys, backoff retries, DLQ, and Prometheus metrics. | `Go` `PostgreSQL` `Redis` `Docker` `Prometheus` | [Repo](https://github.com/dhecode/go-distributed-taskqueue) |
 | **[BotForge (AI Bot Store)](https://github.com/dhecode/ai-bot-store)** | Centralized marketplace to discover, test, and deploy AI automation bots with multi-persona live simulators. | `AI Agents` `JavaScript` `Supabase` `Vercel` | [Live](https://botforge-alpha.vercel.app) · [Repo](https://github.com/dhecode/ai-bot-store) |
 | **[Telegram Job Lead AI](https://github.com/dhecode/telegram-job-lead-bot)** | Autonomous intelligence bot scraping developer job boards, filtering signals with LLMs, and dispatching real-time alerts. | `Node.js` `Telegram API` `Webhooks` `Automation` | [Repo](https://github.com/dhecode/telegram-job-lead-bot) |
-| **[Native iOS Expense Analytics](https://github.com/dhecode/Expense_Tracker)** | Native personal finance & expense analytics iOS app with persistent storage and budget visualizations. | `Swift` `UIKit` `CoreData` `iOS` | [Repo](https://github.com/dhecode/Expense_Tracker) |
 | **[Next.js Portfolio Platform](https://github.com/dhecode/Utkarsh-PortFolio-main)** | Modern TypeScript/Next.js interactive showcase for ventures, engineering case studies, and product launches. | `Next.js` `TypeScript` `Tailwind` `Vercel` | [Live](https://out-gamma-eight-88.vercel.app) · [Repo](https://github.com/dhecode/Utkarsh-PortFolio-main) |
 
 ---
