@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/dhecode/Utkarsh-PortFolio-main/819c8ef909ba85768e833959b62765025ba86d8e/public/profile_image.jpg" width="160" alt="Utkarsh Srivastava" />
+
 <!-- Header Dynamic Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,2,24,30&height=200&section=header&text=Utkarsh&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Technical%20Founder%20%7C%20AI%20%26%20Full-Stack%20Systems%20Architect&descAlignY=62&descSize=17" width="100%"/>
 
