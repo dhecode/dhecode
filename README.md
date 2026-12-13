@@ -6,7 +6,10 @@ I build web applications, iPhone apps and AI tools. I pay particular attention t
 
 ## Selected work
 
-**[Delivery Lab](https://github.com/dhecode/delivery-lab)** is a collection of three small projects I use to explore reliability. Signoff handles conflicting approval decisions. Relay leaves uncertain incident reports for a human. Recall is an iOS source prototype for finding text in screenshots. The web apps run locally and include integration tests.
+**[Delivery Lab](https://github.com/dhecode/delivery-lab)** is a collection of three small projects I use to explore reliability. Signoff handles conflicting approval decisions. Relay leaves uncertain incident reports for a human. Recall is an iOS source prototype for finding text in screenshots. The public demos reset on reload. The local versions of the web apps include integration tests.
+
+**Try the demos**  
+[Signoff](https://dhecode.github.io/delivery-lab/#signoff) · [Relay](https://dhecode.github.io/delivery-lab/#relay) · [Recall web preview](https://dhecode.github.io/delivery-lab/#recall)
 
 | Project | What to look at |
 | --- | --- |
